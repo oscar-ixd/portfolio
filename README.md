@@ -41,7 +41,7 @@ To get started with this portfolio, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/portfolio.git
+   git clone https://oscar-ixd.github.io
    ```
 
 2. Navigate to the project directory:
@@ -81,11 +81,11 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 If you want to get in touch, you can reach me at:
 
 - Email: your.email@example.com
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/yourprofile)
+- LinkedIn: [Your LinkedIn Profile](https://oscar-ixd.github.io)
 
 ## Links
 
-For more information and updates, visit [GitHub](https://github.com). You can also check the [Releases](https://github.com/yourusername/portfolio/releases) section for the latest updates and versions. 
+For more information and updates, visit [GitHub](https://oscar-ixd.github.io). You can also check the [Releases](https://oscar-ixd.github.io) section for the latest updates and versions. 
 
 ![GitHub](https://img.shields.io/badge/GitHub-Visit%20Repo-blue?style=for-the-badge&logo=github)
 
